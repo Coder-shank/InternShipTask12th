@@ -1,0 +1,26 @@
+# ---------- COMMON ----------
+node_modules/
+.env
+.env.local
+.env.development
+.env.production
+.DS_Store
+
+# ---------- BACKEND ----------
+backend/node_modules/
+backend/.env
+backend/uploads/
+
+# ---------- FRONTEND ----------
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# ---------- LOGS ----------
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ---------- BUILD ----------
+build/
+dist/
